@@ -1,6 +1,6 @@
 # KocaMind
 
-**One subscription, many AI models.** A Turkish-first AI assistant that puts chat, image and video generation, an agent, deep research and fully offline on-device AI into a single app.
+**One subscription, many AI models.** An AI assistant that puts chat, image and video generation, an agent, deep research and fully offline on-device AI into a single app.
 
 🌐 [kocamind.com](https://kocamind.com)
 
