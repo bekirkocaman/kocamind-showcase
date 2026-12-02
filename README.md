@@ -21,6 +21,14 @@ Good AI is split across separate apps and separate subscriptions. KocaMind's goa
 | **Offline mode** | Messages queue up without internet and send when the connection returns |
 | **Sync** | Chats sync between Android and web under the same account |
 
+## Recent work (November – December 2026)
+
+- **Security hardening.** Fixed the findings from a self-run penetration test, including an account takeover path in Google sign-in. Added jailbreak pre-screening on chat, agent and IDE endpoints, and a security core that custom prompts cannot override.
+- **KocaMind IDE.** A desktop coding agent (Electron): project context, safe file writes with per-turn undo, terminal, web search, and a hardened CSP with Monaco loaded locally.
+- **Smart context.** Long conversations are summarized on the server, and clients send only the unsummarized tail.
+- **Measurement.** A 60-question Turkish quality evaluation across six categories, used to compare models and routing tiers.
+- **In progress.** Routing for "build me a site/game" requests, truncation detection with a continue action, and a sandboxed HTML preview on web and Android.
+
 ## Architecture
 
 ```
